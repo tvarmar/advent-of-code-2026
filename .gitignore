@@ -1,0 +1,7 @@
+# Puzzle inputs
+inputs/*
+input.txt
+input_*.txt
+
+# Utils
+template.py
