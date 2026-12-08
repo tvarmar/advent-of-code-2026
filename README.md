@@ -1,7 +1,7 @@
 # 🎄Advento of Code 2026 🎄
 
 ![Language](https://img.shields.io/badge/Language-Python-blue)
-![Stars](https://img.shields.io/badge/Stars-2%2F24-yellow)
+![Stars](https://img.shields.io/badge/Stars-4%2F24-yellow)
 ![Year](https://img.shields.io/badge/Year-2026-green)
 
 My personal solutions to Advent of Code 2026, an annual programming challenge created by Eric Wastl.
