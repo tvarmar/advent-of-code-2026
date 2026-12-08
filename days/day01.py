@@ -4,7 +4,7 @@ from time import perf_counter
 DAY = 1
 
 ROOT = Path(__file__).resolve().parents[1]
-INPUT = ROOT / "inputs" / f"day{DAY:01}.txt"
+INPUT = ROOT / "inputs" / f"day{DAY:02}.txt"
 
 
 def parse_input():
