@@ -10,8 +10,8 @@ My personal solutions to Advent of Code 2026, an annual programming challenge cr
 
 | Day | Part 1 | Part 2 | Solution |
 |-----|--------|--------|----------|
-| 01  | ⭐ | ⭐ | [Python](days/day1.py) |
-| 02  | ☆ | ☆ | - |
+| 01  | ⭐ | ⭐ | [Python](days/day01.py) |
+| 02  | ⭐ | ⭐ | [Python](days/day02.py) |
 | 03  | ☆ | ☆ | - |
 | 04  | ☆ | ☆ | - |
 | 05  | ☆ | ☆ | - |
